@@ -39,7 +39,14 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Crynex | Crypto Market Tracker",
     description: "Track the cryptocurrency market with Crynex.",
-    images: ["/og-image.png"],
+        images: [
+      {
+        url: "/https://github.com/Salehmoradi2005/Crynex/blob/main/public/image.png",
+        width: 1888,
+        height: 888,
+        alt: "Crynex — Cryptocurrency Tracker",
+      },
+    ],
   },
 
   icons: {
