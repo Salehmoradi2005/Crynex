@@ -63,7 +63,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                           alt="logo" />
                         Crynex
                       </div>
-                      Menu
+                      <h2 className="mt-4">Menu</h2>
                     </Drawer.Heading>
                   </Drawer.Header>
                   <Drawer.Body className="flex h-full flex-col">
