@@ -7,7 +7,7 @@ import type { ChartRange, Currency, PricePoint } from "@/types/crypto";
 function axisLabel(time: number, range: ChartRange) {
   const date = new Date(time);
   if (range === "1") return date.toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" });
-  if (range === "365" || range === "max") return date.toLocaleDateString("en-US", { month: "short", year: "2-digit" });
+  if (range === "365" ) return date.toLocaleDateString("en-US", { month: "short", year: "2-digit" });
   return date.toLocaleDateString("en-US", { month: "short", day: "numeric" });
 }
 

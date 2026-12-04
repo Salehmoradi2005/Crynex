@@ -120,7 +120,7 @@ function toMarketCoin(raw: RawMarket): MarketCoin {
 const plainText = (html: string) => html.replace(/<[^>]*>/g, "").trim();
 const httpUrl = (value: string | undefined) => (value && /^https?:\/\//i.test(value) ? value : null);
 
-const CHART_TTL: Record<ChartRange, number> = { "1": 120, "7": 300, "30": 900, "90": 900, "365": 3600, max: 3600 };
+const CHART_TTL: Record<ChartRange, number> = { "1": 120, "7": 300, "30": 900, "90": 900, "365": 3600};
 
 export const coingecko: MarketDataProvider = {
   async getMarkets(currency: Currency, ids?: string[]) {
@@ -187,9 +187,9 @@ export const coingecko: MarketDataProvider = {
   },
 
   async getChart(id, currency, range) {
-    if (range === "max" && !isPro) {
-      throw new UpstreamError("All-time history needs a paid CoinGecko plan.", 403);
-    }
+    // if (range === "max" && !isPro) {
+    //   throw new UpstreamError("All-time history needs a paid CoinGecko plan.", 403);
+    // }
     const result = await query<{ prices?: [number, number][] }>(
       CHART_TTL[range],
       `/coins/${encodeURIComponent(id)}/market_chart`,
