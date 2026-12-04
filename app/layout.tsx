@@ -31,7 +31,14 @@ export const metadata: Metadata = {
       "Your gateway to cryptocurrency market insights.",
     url: "https://crynex.com",
     siteName: "Crynex",
-    images: ["/og-image.png"],
+    images: [
+      {
+        url: "/https://github.com/Salehmoradi2005/Crynex/blob/main/public/image.png",
+        width: 1888,
+        height: 888,
+        alt: "Crynex — Cryptocurrency Tracker",
+      },
+    ],
     type: "website",
   },
 
