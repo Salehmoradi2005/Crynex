@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     siteName: "Crynex",
     images: [
       {
-        url: "/https://github.com/Salehmoradi2005/Crynex/blob/main/public/image.png",
+        url: "/og-image.png",
         width: 1888,
         height: 888,
         alt: "Crynex — Cryptocurrency Tracker",
