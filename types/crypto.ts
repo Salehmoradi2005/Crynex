@@ -1,7 +1,7 @@
 export const CURRENCIES = ["usd", "eur", "gbp"] as const;
 export type Currency = (typeof CURRENCIES)[number];
 
-export const CHART_RANGES = ["1", "7", "30", "90", "365", "max"] as const;
+export const CHART_RANGES = ["1", "7", "30", "90", "365"] as const;
 export type ChartRange = (typeof CHART_RANGES)[number];
 
 export interface MarketCoin {

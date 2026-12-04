@@ -14,7 +14,6 @@ interface Slice {
   fill: string;
 }
 
-/** Colours are assigned by coin id order so a price move never repaints a coin. */
 function toSlices(holdings: Holding[]): Slice[] {
   const open = holdings.filter((h) => (h.value ?? 0) > 0);
   const top = open.slice(0, SLOTS).sort((a, b) => a.coin.id.localeCompare(b.coin.id));

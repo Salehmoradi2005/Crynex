@@ -9,7 +9,7 @@ import { usePreferences } from "@/store/preferences";
 import { CHART_RANGES, type ChartRange } from "@/types/crypto";
 import { PercentChange } from "./percent-change";
 
-const LABELS: Record<ChartRange, string> = { "1": "24H", "7": "7D", "30": "30D", "90": "90D", "365": "1Y", max: "All" };
+const LABELS: Record<ChartRange, string> = { "1": "24H", "7": "7D", "30": "30D", "90": "90D", "365": "1Y"};
 
 export function PriceHistory({ id, allTimeHistory }: { id: string; allTimeHistory: boolean }) {
   const [range, setRange] = useState<ChartRange>("7");
@@ -26,7 +26,7 @@ export function PriceHistory({ id, allTimeHistory }: { id: string; allTimeHistor
           <Tabs.ListContainer>
             <Tabs.List aria-label="Chart timeframe">
               {CHART_RANGES.map((r) => (
-                <Tabs.Tab key={r} id={r} isDisabled={r === "max" && !allTimeHistory}>
+                <Tabs.Tab key={r} id={r} >
                   {LABELS[r]}
                   <Tabs.Indicator />
                 </Tabs.Tab>
