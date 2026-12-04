@@ -14,7 +14,7 @@ import Image from "next/image";
 function Brand() {
   return (
     <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">
-      <Image className="rounded-xl mx-3" src="/logo.webp" width={30} height={30} alt="logo" /> Crynex
+      <Image className="rounded-xl mx-3" src="/logo.webp" width={25} height={25} alt="logo" /> Crynex
     </Link>
   );
 }
@@ -59,7 +59,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   <Drawer.Header>
                     <Drawer.Heading>
                       <div className="flex items-center md:hidden">
-                        <Image className="rounded-xl mx-3" src="/logo.webp" width={40} height={40}
+                        <Image className="rounded-xl mx-3" src="/logo.webp" width={25} height={25}
                           alt="logo" />
                         Crynex
                       </div>
