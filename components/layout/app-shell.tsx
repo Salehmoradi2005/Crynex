@@ -90,7 +90,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </div>
         </header>
         <main className="mx-auto max-w-[1500px] p-4 sm:p-6">{children}</main>
-        <footer className="px-6 pb-6 lg:hidden"></footer>
+        <footer className="px-6 pb-6 lg:hidden">
+          <div className="flex m-auto justify-center items-center">
+            <p>Developed with ❤️ by <a href="https://www.linkedin.com/in/saleh-moradi-597855187">Saleh</a></p>
+          </div>
+        </footer>
       </div>
     </div>
   );
