@@ -2,6 +2,12 @@ import type { Metadata } from "next";
 import { AppShell } from "@/components/layout/app-shell";
 import { Providers } from "./providers";
 import "./globals.css";
+import type { Viewport } from "next";
+import { InstallApp } from "@/components/install-app";
+
+export const viewport: Viewport = {
+  themeColor: "#000000"
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://crynex.cephcore.ir"),
@@ -72,6 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="bg-background text-foreground antialiased">
+        <InstallApp />
         <Providers>
           <AppShell>{children}</AppShell>
         </Providers>

@@ -45,7 +45,6 @@ export function PriceHistory({ id, allTimeHistory }: { id: string; allTimeHistor
       ) : (
         <PriceChart data={points} range={range} currency={currency} />
       )}
-      {!allTimeHistory && <p className="text-xs text-muted">“All” needs a paid CoinGecko plan; free access covers up to one year.</p>}
     </Card>
   );
 }

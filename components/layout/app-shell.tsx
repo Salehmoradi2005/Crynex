@@ -10,6 +10,7 @@ import { CURRENCIES } from "@/types/crypto";
 import { GlobalSearch } from "./global-search";
 import { NavLinks } from "./nav-links";
 import Image from "next/image";
+import appConfig from "@/config";
 
 function Brand() {
   return (
@@ -26,7 +27,7 @@ const Attribution = () => (
     <a href="https://www.coingecko.com" target="_blank" rel="noreferrer" className="text-xs text-muted hover:text-foreground">
       Data provided by CoinGecko
     </a>
-    <p className=" text-gray-300">Version 1.0</p>
+    <p className=" text-gray-300">{appConfig.version}</p>
   </>
 );
 
