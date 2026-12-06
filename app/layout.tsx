@@ -78,7 +78,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="bg-background text-foreground antialiased">
-        <InstallApp />
         <Providers>
           <AppShell>{children}</AppShell>
         </Providers>

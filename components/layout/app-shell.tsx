@@ -11,6 +11,7 @@ import { GlobalSearch } from "./global-search";
 import { NavLinks } from "./nav-links";
 import Image from "next/image";
 import appConfig from "@/config";
+import { InstallApp } from "../install-app";
 
 function Brand() {
   return (
@@ -22,8 +23,8 @@ function Brand() {
 
 const Attribution = () => (
   <>
-
-
+    <InstallApp />
+    <br />
     <a href="https://www.coingecko.com" target="_blank" rel="noreferrer" className="text-xs text-muted hover:text-foreground">
       Data provided by CoinGecko
     </a>
